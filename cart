@@ -1,0 +1,31 @@
+<html>
+    <head>
+    </head>
+    
+    <body>
+        <div id="d1">
+            </div>
+            <script>
+                var d =document.getElementById("d1");
+                 var arr1=["https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+                 "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+                 "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+                "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+                "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"];
+                var arr2=["mascara-lash-princess","eyeshadow-palette-with-mirror","powder-canister","red-nail-polish","calvin-kelvin-ck-one"];
+            for(var i=0;i<=arr1.length-1;i++){
+            var c=document.createElement("img");
+            c.src=arr1[i];
+            var e=document.createElement("h1");
+            e.innerText=arr2[i];
+            d.appendChild(c);
+            d.appendChild(e);
+            }
+            d.style.backgroundColor="gray";
+            d.style.display="flex";
+            d.style.justifyContent="space-evenly";
+            d.style.color="lightblue";
+        document.body.append(d);
+           </script>
+    </body>
+</html>
